@@ -7,3 +7,4 @@ Bu günlükte bilgisayar mühendisliği alanında yeni öğrendiğim konuları, 
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 01.12.2026 | Hash Fonksiyonları ve Veri Bütünlüğü | [bilgi-guvenligi/hash-fonksiyonlari.md](bilgi-guvenligi/hash-fonksiyonlari.md) |
